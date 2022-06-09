@@ -1,6 +1,6 @@
 # Einleitung
 
-Leihs dient der Verwaltung von Geräte-Ausleihen. Der Katalog des Inventars steht den Kunden auf einer Website zur Verfügung. Diese können nach erfolgreicher Suche eine verbindliche Reservationsanfrage tätigen, die anschliessend noch von den Ausleihe-Verwaltern genehmigt werden muss. Üblicherweise wird der bestellte Artikel danach zur Abholung am Schalter bereit gestellt.
+Leihs dient der Verwaltung von Geräte-Ausleihen und zur Erfassung des Inventars. Der Katalog des Inventars steht den Kunden auf einer Website zur Verfügung. Diese können nach erfolgreicher Suche eine verbindliche Reservationsanfrage tätigen, die anschliessend noch von den Ausleihe-Verwaltern genehmigt werden muss. Üblicherweise wird der bestellte Artikel danach zur Abholung am Schalter bereit gestellt.
 
 Erläuterungen zu den vielfältigen Funktionen von Leihs finden Sie in den Kapiteln dieser Dokumentation:
 
