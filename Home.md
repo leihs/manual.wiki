@@ -2,7 +2,7 @@
 
 Leihs dient der Verwaltung von Geräte-Ausleihen und zur Erfassung des Inventars. Der Katalog des Inventars steht den Kunden auf einer Webseite zur Verfügung. Diese können nach erfolgreicher Suche eine verbindliche Reservationsanfrage tätigen, die anschliessend von den Ausleihe-Verwalter:innen genehmigt werden muss. Üblicherweise wird der bestellte Artikel danach zur Abholung am Schalter bereitgestellt.
 
-Seit Q2 2022 ist der Reservations-Bereich von Leihs auf kleine Displays optimiert. Somit können Nutzer:innen über ihr Handy Gegenstände reservieren. Im Zuge dieser Einführung sind neue Funktionen wie das setzen von Favoriten, bestehende Reservationen erneut bestellen und Reservationen löschen. 
+Seit Q2 2022 ist der Reservations-Bereich von Leihs auf kleine Displays optimiert. Somit können Nutzer:innen über ihr Handy Gegenstände reservieren. Im Zuge dieser Einführung sind neue Funktionen, wie das setzen von Favoriten, bestehende Reservationen erneut bestellen und Reservationen löschen, hinzugekommen. 
 
 Erläuterungen zu den vielfältigen Funktionen von Leihs finden Sie in den Kapiteln dieser Dokumentation:
 
@@ -25,12 +25,15 @@ Erläuterungen zu den vielfältigen Funktionen von Leihs finden Sie in den Kapit
 - _Gerätepark_: Kataloge von Modellen und Gegenständen werden als Geräteparks erfasst.
 - _Gruppen_: Mithilfe von Gruppen können Kunden bevorzugt behandelt werden.
 
-## Leihs-Startseite
+## Leihs-Mobile-App
 
-Die Startseite ist in drei Bereiche unterteilt:
+Die Mobile-App bietet den Usern seit Mitte 2022 die Möglichkeit, Gegenstände per Handy zu bestellen. Die Mobile-App ist auf kleine Displays optimiert und bietet zudem neue Funktionen. Dieselben Funktionserweiterungen und die neue Oberfläche werden bald auch für grössere Displays optimiert sein. 
 
-- _Navigationsleiste_ (oben): Mit der Suchfunktion können Sie mithilfe von Stichwörtern den gesamten Leihs-Katalog durchsuchen. "Bestellungen" führt Sie zur Übersicht über Ihre bestellten Gegenstände, "Abzuholen" zu bereits genehmigten Bestellungen. "Geräteparks" zeigt Ihnen die entsprechende Beschreibung an. Falls Sie zum Verwalten des Inventars berechtigt sind, können Sie rechts zwischen Ausleihen und Verwalten wechseln.
-- _Kategorien_ (links): Klicken Sie auf eines der Kategorie-Bilder, um die zugehörigen Gegenstände anzusehen. Wenn Sie den Mauszeiger über das Dreiecksymbol einer Kategorie bewegen, können Sie direkt zu einer Subkategorie gelangen.
-- _Warenkorb_ (rechts): Hier sehen Sie die von Ihnen vorgemerkten Gegenstände sowie deren Reservationszeit. Sie können Gegenstände für 30min vormerken, ohne diese definitiv zu bestellen. Klicken Sie auf "Reservation abschliessen", um zum Bestätigungsdialog Ihrer Bestellung zu gelangen.
+Neue Mobile-App aufrufen:
 
-![Screenshot](./assets/Ausleihen_Start.png)
+![Leihs_Banner](https://user-images.githubusercontent.com/3356016/173676453-b0e9916c-b844-4080-9b01-e017d697e4b7.png)
+
+Startseite der neuen Mobile-App mit zusätzlichen Funktionen:
+
+![leihs borrow mobile screenshot iphone (2)](https://user-images.githubusercontent.com/3356016/173677610-226a5c89-d8e2-4ebc-829a-d91cd0bdc1e6.png)
+
