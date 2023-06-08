@@ -15,6 +15,17 @@ Gruppen kann ein exklusives Kontingent zugewiesen werden, um spezielle Ansprüch
 Gegenstände eines Geräteparks können mithilfe von Kategorien geordnet werden. Kategorien helfen den Kunden, sich im Inventar zu orientieren. Eine Kategorie kann Subkategorien beinhalten. Zur Verwaltung von Kategorien wählen Sie in der Navigationsleiste den gewünschten [Gerätepark](#geräteparks), klicken dann auf "Inventar" und wechseln schlussendlich zum Reiter "Kategorien".
 ![Screenshot](./assets/Inventar_Kategorien.png)
 
+# Vorlagen
+
+Die Volagen erlaubt es "Bestellung"-Vorlagen zu erstellen, welche mehrere Gegenstände die in Kombination werden, enthält.
+
+Um eine neue Vorlage zu erstellen, klickt man den Button `Neue Vorlage` auf der Vorlagenübersicht an. Der Vorlage muss ein sprechender Name vergeben werden. Mit hilfe des Auswahlfeldes des Modelle können nun die gewünschten Modelle hinzugefügt/entfernt werden. Ebenso kann die Menge der Modelle definiert werden.
+
+![Screenshot](./assets/Inventar_Vorlagen.png)
+![Screenshot](./assets/Inventar_Vorlage_erstellen.png)
+
+
+
 # Modelle
 
 Stellen Sie sicher, dass Sie sich im gewünschten [Gerätepark](#geräteparks) befinden. Suchen Sie das zum neuen Gegenstand passende Modell in Leihs, indem Sie die Suchfunktion in der Navigationsleiste benützen. Wenn dies misslingt, müssen Sie ein neues Modell erfassen. Klicken Sie in der Navigationsleiste auf "Inventar" und bewegen dann den Mauszeiger auf "Inventar hinzufügen". Wählen Sie "Modell" aus.

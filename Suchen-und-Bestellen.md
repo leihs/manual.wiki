@@ -1,68 +1,138 @@
-## Suchen und Bestellen über die neue Mobile-App
+## User-Interface
 
-Die Mobile-App bietet den Usern seit Mitte 2022 die Möglichkeit, Gegenstände per Handy zu bestellen. Die Mobile-App ist auf kleine Displays optimiert und bietet zudem neue Funktionen. Dieselben Funktionserweiterungen und die neue Oberfläche werden bald auch für grössere Displays optimiert sein. 
+Leihs hat ab Version 7 eine optimierte Darstellung für mobile Geräte und eine neue Oberfläche für Desktop-Auflösungen.
 
-Die neue Mobile-App kann über die gewohnte Startseite oben im Banner aufgerufen werden.
+Ansicht der Applikation mit Desktop-Auflösung:
+![Leihs Ausleihe Desktop-Ansicht](./assets/Ausleihen_Desktop-Ansicht.png)
 
-![Leihs_Banner_2](https://user-images.githubusercontent.com/3356016/173679008-37350a78-3753-467f-be3f-cd8d38e9444b.png)
+Ansicht für Mobiles:
+![Leihs Ausleihe Mobile-Ansicht](./assets/Ausleihen_Mobile-Ansicht.png "Leihs Ausleihe Mobile-Ansicht")
 
+Ansicht für Tablets:
+![Leihs Ausleihe Tablet-Ansicht](./assets/Ausleihen_Tablet-Ansicht.png "Leihs Ausleihe Tablet-Ansicht")
 
-Startseite der neuen Mobile-App mit zusätzlichen Funktionen:
-
-![leihs borrow mobile screenshot iphone (2)](https://user-images.githubusercontent.com/3356016/173678513-1dc1d569-fc64-4008-8720-592494ec0f95.jpg)
-
-Zusätzliche Funktionen sind:
-- Favoriten setzten
-- Bestehende Bestellungen erneut bestellen
-- Noch ungenehmigte Bestellungen stornieren
-- Ansicht aller vergangenen und pendenten Bestellungen
-
-
-Die folgende Dokumentation beschreibt das Suchen und Bestellen in der herkömmlichen Leihs-Applikation (nicht Mobile-App). Die Dokumentation der Mobile-App wird bald nachgeliefert. 
 
 # Gegenstand suchen
 
-Einen spezifischen Gegenstand finden Sie am einfachsten mithilfe der **Suchfunktion** in der Navigationsleiste. Sie können nach Modellbezeichnung, Kategorie, Hersteller usw. suchen.
 
-![Screenshot](./assets/Ausleihen_Suchergebnisse.png)
+## Volltextsuche
 
-Die Suche kann mit folgenden Funktionen verfeinert werden:
+Einen spezifischen Gegenstand finden Sie am einfachsten mithilfe der **Suchfunktion**. Sie können im Suchfeld nach Modellbezeichnung, Hersteller etc. suchen.
 
-- _Suchfunktion_ "In list": Filtern der bestehenden Trefferliste mit weiteren Stichwörtern.
-- _Startdatum/Enddatum_: Filtern nach Verfügbarkeit.
-- _Gerätepark_: Filtern nach einem bestimmten Gerätepark.
+![Suche](./assets/Ausleihen_Suchen.png)
 
-Ganz rechts in der Filterleiste können Sie den **Sortiermodus** der Trefferliste wählen \(bspw. Modell - alphabetisch aufsteigend\).
 
-Bewegen sie den Mauszeiger über einen Gegenstand in der Trefferliste, um ein Pop-Up Fenster mit einer **Kurzbeschreibung** anzuzeigen. Zur vollständigen Beschreibung eines Gegenstands gelangen Sie mit einem Klick auf selbigen. Klicken Sie auf das Plus-Symbol eines Gegenstands, um dessen **Verfügbarkeit** anzuzeigen.
+## Filterfunktion
 
-# Gegenstand bestellen
+Die Suchresultate können mit folgenden Filtern eingegrenzt werden:
 
-![Screenshot](./assets/Ausleihen_Zur_Bestellung_hinzufuegen.png)
+- _Stichwort_: Filtern der Trefferliste mit Stichwörtern.
+- _Verfügbarkeit_: Filtern nach Datums-Bereich und Anzahl mit Prüfung auf Verfügbarkeit.
+- _Inventarparks_: Filtern in einem bestimmten Inventarpark.
 
-Ein Kalender zeigt Ihnen die **verfügbare Anzahl** des gewünschten Gegenstands für jeden Tag an. Klicken Sie auf einen Tag, um diesen als **Start- bzw. Enddatum** zu definieren. Wenn Sie das Augen-Symbol der Anzeige des Start- bzw. Enddatums oben anklicken, springt der Kalender zum entsprechenden Tag. Mit "**Hinzufügen**" bestätigen Sie die Ausleihfrist. Der gewünschte Gegenstand ist nun während 30min im Warenkorb vorgemerkt.
+![Filter](./assets/Ausleihen_Filter.png)
+![Filter mit Verfügbarkeits-Prüfung](./assets/Ausleihen_Filter_Verfügbarkeit_aktiv.png)
 
-# Kategorien benützen
+
+## Suche über Kategorien
 
 Anstatt mit Stichwörtern können Sie auch anhand von Kategorien Gegenstände suchen. Wählen Sie dazu auf der **Startseite** zuerst eine Kategorie an.
 
-Nun können Sie links eine **Subkategorie** wählen oder mithilfe der **Filterleiste** ihre Suche eingrenzen.
+Nun können Sie links eine **Unterkategorie** wählen. Kategorien mit einem `-` Zeichen sind weitere Unterkategorien, welche tiefer in die Struktur des Katalogs navigieren. Die aktuelle gewählte Kategorie wird **hervorgehoben**.
+
+Die übergeordneten Kategorien können mit Klick auf deren Bezeichnung direkt angesprungen werden.
+
+![Ausleihe-Katalog Kategorien](./assets/Ausleihen_Katalog_Subkategorien.png)
+
+## Vorlagen
+
+Die Kategorie `Vorlagen` beinhaltet "Bestellungs"-Vorlagen, welche mehrere Gegenstände die oft zusammen bestellt werden, bereit hält.
+
+Mit dem Button `Gegenstände bestellen` können sehr einfach alle Gegenstände, die in der Vorlage aufgeführt sind, miteinander bestellt werden. Es öffnet sich ein Modal Screen, in welchem der Zeitraum für die Ausleihe bestimmt wird.
+
+![Ausleihe-Kategorie Vorlagen](./assets/Ausleihen_Vorlagen.png)
+
+
+
+
+
+
+
+
+# Gegenstand bestellen
+
+Ein Gegenstand kann auf der Detailseite mit dem Button `Hinzufügen` dem Warenkorb hinzugefügt werden. 
+
+![Gegenstand Detailseite](./assets/Ausleihen_Gegenstand_hinzufügen.png)
+
+
+Beim Klick öffnet sich ein Modal Screen, in welchem ein Kalender die **Verfügbarkeit** des gewünschten Gegenstands anzeigt. 
+
+![Gegenstand hinzufügen](./assets/Ausleihen_Gegenstand_ausleihen.png)
+
+Mit Klick auf ein Tag wird das Startdatum der Ausleihe bestimmt. Mit der Auswahl eines weiteren Tages wird die Zeitspanner der Ausleihe festgelegt.
+
+Tage, an denen der Gegenstand oder die definierte Menge nicht verfügbar ist, werden ${\color{red}Rot}$ markiert.
+
+Tage, an denen die Gegenstände in genügender Menge verfügbar sind, werden ${\color{blue}Blau}$ gekennzeichnet.
+
+Mit der Option **Verfügbarkeit im Kalender anzeigen** wird pro Tag die verfügbare Menge des Gegenstandes eingeblendet.
+
+Mit Klick auf Button `Hinzufügen` wird der Gegenstand mit der definierten Menge für die gewählte Zeitspanne im Warenkorb vorgemerkt. Wenn der Button inaktiv bleibt, ist die generelle Verfügbarkeit nicht gegeben oder die maximale Ausleihdauer überschritten worden.
+
+Der Warenkorb rechts oben in der Navigationsleiste zeigt nun die Anzahl Gegenstände im Warenkob an.
+
+
 
 # Bestellung abschliessen
 
-Wenn Sie rechts auf "Bestellung abschliessen" klicken, wird der Warenkorb angezeigt.
+Um die Bestellung abzuschliessen, kann der Warenkorb über Klick auf das Warenkorb-Icon rechts in der Navigationsleiste erreicht werden.
 
-Überprüfen Sie Ihre Ausleihen, bei Bedarf können Sie Anzahl und Ausleihfrist mit "Eintrag ändern" modifizieren. Wenn Sie eine **Vormerkung löschen** möchten, bewegen Sie den Mauszeiger über deren Dreiecksymbol und klicken auf "Löschen". Bevor Sie die Bestellung absenden können, müssen Sie noch einen **Zweck** angeben. Bedenken Sie dabei, dass dieser für die Genehmigung Ihrer Ausleihe ausschlaggebend ist. Schlussendlich bestätigen Sie mit "Bestellung abschicken". Ihre Bestellung wird nun von der Ausleihe einer **Überprüfung** unterzogen, bevor diese genehmigt bzw. abgelehnt wird. Sie werden per E-Mail darüber informiert.
-
-# Offene Bestellungen
-
-Klicken Sie in der Navigationsleiste auf "Bestellungen", um eine Übersicht Ihrer Bestellungen anzuzeigen.
-
-Beachten Sie, dass getätigte Bestellungen nicht storniert werden können! Falls Ihre Bestellung nicht genehmigt wurde, wird Sie automatisch aus der Liste offener Bestellungen entfernt.
-
-# Genehmigte Bestellungen
-
-Klicken Sie in der Navigationsleiste auf "Abzuholen", um eine Übersicht Ihrer genehmigter Bestellungen anzuzeigen.
+Die Gegenstände im Warenkorb sind nur für eine bestimmte Zeit reserviert. Diese Zeit lässt sich in der Leihs-Instanz global definieren. Wird mehr Zeit bei der Bestellung benötigt, kann mit Klick auf Button `Zeitlimit zurückstellen` der Timer auf das Standard-Zeitlimit zurückgestellt werden.
 
 
-Beachten Sie, dass Bestellungen bei der Genehmigung u.U. angepasst \(Anzahl, Ausleihfrist, o.ä.\) wurden!
+![Warenkorb-Ansicht](./assets/Ausleihen_Warenkorb.png)
+
+Die Ausleihdauer oder Menge der Gegenstände im Warenkob kann geändert werden. Mit Klick auf den Gegenstand öffnet sich der Modal Screen, in welchem die Menge und Dauer geändert werden kann. Die Verfügbarkeit wird hierbei wiederum geprüft.
+
+Wenn der Warenkorb wie gewüscht befüllt ist, kann die Bestellung abgeschlossen werden. Dies wird mit Klick auf Button `Bestellung abschicken` erreicht. Dabei öffnet sich ein Modal Screen in welchem der Bestellung ein `Titel` und ein `Zweck` erfasst werden muss. Bedenken Sie dabei, dass dieser für die Genehmigung Ihrer Ausleihe ausschlaggebend ist. Die Bestellung wird nun von der Ausleihe einer **Überprüfung** unterzogen, bevor diese genehmigt bzw. abgelehnt wird. Die ausleihende Person wird per E-Mail darüber informiert.
+
+
+![Zweck der Bestellung bestimmen](./assets/Ausleihen_Bestellung_abschicken.png)
+
+
+Sollen alle Gegenstände im Warenkorb entfernt werden, kann der Button `Warenkob löschen` gewählt werden.
+
+
+
+# Übersicht Bestellungen
+
+Bestellungen in den verschiedenen Stati können in der Navigationsleiste in `Bestellungen` eingesehen werden.
+
+Achtung: getätigte Bestellungen können nicht storniert werden! Falls eine Bestellung nicht genehmigt wurde, wird Sie automatisch aus der Liste offener Bestellungen entfernt.
+
+
+![Übersicht Bestellungen](./assets/Ausleihen_Bestellungen.png)
+
+
+Mit Klick auf die Zeile einer Bestellung können die Details eingesehen werden. Ebenfalls zugänglich ist der Download des Vertrag dieser Bestellung.
+
+Wenn dieselbe Bestellung für einen anderen Zeitraum wiederholt werden möchte, kann dies mittels Klick auf Button `Bestellung wiederholen` erreicht werden. Dabei öffnet sich der Modal Screen, in welchem der Zeitraum der neuen Bestellung definiert wird. Nach Abschluss werden alle Gegenstände in den Warenkorb gelegt. Die neue Bestellung wird wie gehabt im Warenkob abgeschlossen.
+
+![Übersicht Bestellungen](./assets/Ausleihen_Bestellung_detail.png)
+
+
+
+
+
+# Favoriten
+
+In den Favoriten können Gegenstände die oft bestellt werden, verwaltet werden werden. Die Gegenstände können über den Katalog auf der Detailseite mit Button `Zu Favoriten hinzufügen` hinzugefügt werden. Ist der Gegenstand bereits in den Favoriten vorhanden, kann dieser mit Button `Von Favoriten entfernen` wieder aus den Favoriten gelöscht werden.
+
+![Favoriten](./assets/Ausleihen_Favoriten.png)
+
+![Favoriten hinzufügen](./assets/Ausleihen_Favoriten_hinzufuegen.png)
+
+
+
+
