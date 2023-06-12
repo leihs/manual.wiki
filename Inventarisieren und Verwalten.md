@@ -17,9 +17,9 @@ Gegenstände eines Geräteparks können mithilfe von Kategorien geordnet werden.
 
 # Vorlagen
 
-Die Volagen erlaubt es "Bestellung"-Vorlagen zu erstellen, welche mehrere Gegenstände die in Kombination werden, enthält.
+Das Vorlagen-Feature erlaubt es "Bestellung"-Vorlagen zu erstellen, welche mehrere Gegenstände, die in Kombination bestellt werden, enthält.
 
-Um eine neue Vorlage zu erstellen, klickt man den Button `Neue Vorlage` auf der Vorlagenübersicht an. Der Vorlage muss ein sprechender Name vergeben werden. Mit hilfe des Auswahlfeldes des Modelle können nun die gewünschten Modelle hinzugefügt/entfernt werden. Ebenso kann die Menge der Modelle definiert werden.
+Um eine neue Vorlage zu erstellen, klickt man den Button `Neue Vorlage` auf der Vorlagenübersicht an. Der Vorlage muss ein sprechender Name vergeben werden. Mit Hilfe des Auswahlfeldes des Modells können nun die gewünschten Modelle hinzugefügt/entfernt werden. Ebenso kann die Menge der Modelle definiert werden.
 
 ![Screenshot](./assets/Inventar_Vorlagen.png)
 ![Screenshot](./assets/Inventar_Vorlage_erstellen.png)

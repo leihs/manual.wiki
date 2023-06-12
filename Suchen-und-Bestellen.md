@@ -17,7 +17,7 @@ Ansicht für Tablets:
 
 ## Volltextsuche
 
-Einen spezifischen Gegenstand finden Sie am einfachsten mithilfe der **Suchfunktion**. Sie können im Suchfeld nach Modellbezeichnung, Hersteller etc. suchen.
+Einen spezifischen Gegenstand finden Sie am Einfachsten mithilfe der **Suchfunktion**. Sie können im Suchfeld nach Modellbezeichnung, Hersteller etc. suchen.
 
 ![Suche](./assets/Ausleihen_Suchen.png)
 
