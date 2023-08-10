@@ -31,7 +31,8 @@ Die Suchresultate können mit folgenden Filtern eingegrenzt werden:
 - _Inventarparks_: Filtern in einem bestimmten Inventarpark.
 
 ![Filter](./assets/Ausleihen_Filter.png)
-![Filter mit Verfügbarkeits-Prüfung](./assets/Ausleihen_Filter_Verfügbarkeit_aktiv.png)
+<img width="1477" alt="Ausleihen_Filter_Verfuegbarkeit_aktiv" src="https://github.com/leihs/manual/assets/123965725/5ffd5013-555c-45dd-a8ec-edb8d69015be">
+
 
 
 ## Suche über Kategorien
@@ -63,7 +64,8 @@ Mit dem Button `Gegenstände bestellen` können sehr einfach alle Gegenstände, 
 
 Ein Gegenstand kann auf der Detailseite mit dem Button `Hinzufügen` dem Warenkorb hinzugefügt werden. 
 
-![Gegenstand Detailseite](./assets/Ausleihen_Gegenstand_hinzufügen.png)
+<img width="1230" alt="Ausleihen_Gegenstand_hinzufuegen" src="https://github.com/leihs/manual/assets/123965725/0e5b3b59-5a65-4ba1-9091-fb35418f3da9">
+
 
 
 Beim Klick öffnet sich ein Modal Screen, in welchem ein Kalender die **Verfügbarkeit** des gewünschten Gegenstands anzeigt. 
