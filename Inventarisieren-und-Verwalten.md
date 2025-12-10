@@ -5,9 +5,9 @@ _Diese Seite betrifft nur Personen, die über die nötigen Berechtigungen verfü
 Berechtigungen zur Ausleihe von Gegenständen können mithilfe von Geräteparks geregelt werden. Kunden können nur jene Gegenstände ausleihen, die zu einem Gerätepark gehören, für welchen sie freigeschaltet sind. Am Anfang der Inventarisierung eines neuen Gegenstandes steht deshalb immer die Entscheidung, wer zu dessen Ausleihe berechtigt sein soll. Wählen Sie in der Navigationsleiste den passenden Gerätepark und wechseln dann zum Bereich "Inventar".
 ![Screenshot](./assets/Inventar_Geraetepark_Inventar.png)
 
-# Gruppen
+# Anspruchsgruppen
 
-Gruppen kann ein exklusives Kontingent zugewiesen werden, um spezielle Ansprüche zu regeln. Das Kontingent wird mit Gegenständen aus dem betreffenden Geräteparks gebildet. Kunden, die nicht zur Gruppe gehören, haben darauf keinen Zugriff. Die Zugriffsbeschränkung wird von Leihs mithilfe der Verfügbarkeit gesteuert. Um Gruppen zu bewirtschaften, wählen Sie in der Navigationsleiste den gewünschten [Gerätepark](#geräteparks), klicken dann auf "Verwalten" und wählen schlussendlich den Reiter "Gruppen".
+Anspruchsgruppen kann ein exklusives Kontingent zugewiesen werden, um spezielle Ansprüche zu regeln. Das Kontingent wird mit Gegenständen aus dem betreffenden Geräteparks gebildet. Kunden, die nicht zur Gruppe gehören, haben bei der Reservation keinen Anspruch auf die kontigentierte Menge dieser Gegenstände. Die zur Reservierung verfügbare Menge wird von Leihs durch den Verfügbarkeitsalgorithmus gesteuert. Um Anspruchsgruppen zu bewirtschaften, wählen Sie in der Navigationsleiste den gewünschten [Gerätepark](#geräteparks), klicken dann auf "Verwalten" und wählen schlussendlich den Reiter "Gruppen".
 ![Screenshot](./assets/Verwalten_Gruppen.png)
 
 # Kategorien
