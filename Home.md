@@ -24,4 +24,5 @@ Erläuterungen zu den vielfältigen Funktionen von Leihs finden Sie in den Kapit
 - _Option_: Gegenstände von ergänzender Funktionalität und geringem Wert sind als Option ohne eigene Inventarnummer registriert \(beispielsweise Adapter oder Ladegeräte\).
 - _Gerätepark_: Kataloge von Modellen und Gegenständen werden als Geräteparks erfasst.
 - _Gruppen_: Mithilfe von Gruppen können Kunden bevorzugt behandelt werden.
+- _Anspruchsgruppen_: Über die Anspruchsgruppen lassen sich die reservierbaren Mengen für ausgewählte Kunden/Gruppen steuern.
 
