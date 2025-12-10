@@ -7,7 +7,7 @@ Berechtigungen zur Ausleihe von Gegenständen können mithilfe von Geräteparks 
 
 # Anspruchsgruppen
 
-Anspruchsgruppen kann ein exklusives Kontingent zugewiesen werden, um spezielle Ansprüche zu regeln. Das Kontingent wird mit Gegenständen aus dem betreffenden Geräteparks gebildet. Kunden, die nicht zur Gruppe gehören, haben bei der Reservation keinen Anspruch auf die kontigentierte Menge dieser Gegenstände. Die zur Reservierung verfügbare Menge wird von Leihs durch den Verfügbarkeitsalgorithmus gesteuert. Um Anspruchsgruppen zu bewirtschaften, wählen Sie in der Navigationsleiste den gewünschten [Gerätepark](#geräteparks), klicken dann auf "Verwalten" und wählen schlussendlich den Reiter "Gruppen".
+Anspruchsgruppen kann ein exklusives Kontingent zugewiesen werden, um spezielle Ansprüche zu regeln. Das Kontingent wird mit Gegenständen aus dem betreffenden Gerätepark gebildet. Kunden, die nicht zur Gruppe gehören, haben bei der Reservation keinen Anspruch auf die kontigentierte Menge dieser Gegenstände. Die zur Reservierung verfügbare Menge wird von Leihs durch den Verfügbarkeitsalgorithmus gesteuert. Um Anspruchsgruppen zu bewirtschaften, wählen Sie in der Navigationsleiste den gewünschten [Gerätepark](#geräteparks), klicken dann auf "Verwalten" und wählen schlussendlich den Reiter "Gruppen".
 ![Screenshot](./assets/Verwalten_Gruppen.png)
 
 # Kategorien
